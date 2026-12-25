@@ -1,0 +1,141 @@
+screen 320 x 640
+Success
+Starting: Intent { cmp=com.dragony.bitkibakimi/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.bitkibakimi/.ui.MainActivity
+TotalTime: 3048
+WaitTime: 3411
+Complete
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_empty_add at 160 428
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_preset at 160 432
+tap resource-id=com.dragony.bitkibakimi:id/bitki_preset_search at 178 166
+typed into bitki_preset_search -> 'orch'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_preset_item at 160 583
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_name at 208 542
+typed into bitki_edit_name -> 'Salon Orkide'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_room at 208 475
+typed into bitki_edit_room -> 'Salon'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_water at 104 599
+water typed: '5'
+tap resource-id=com.dragony.bitkibakimi:id/bitki_dlg_ok at 220 403
+tap text=2 days ago at 84 281
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_note at 160 551
+typed into bitki_edit_note -> 'Haftada bir kontrol'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_save at 260 54
+tap text=Allow at 160 360
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_add at 268 586
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_name at 208 542
+typed into bitki_edit_name -> 'Kaktus'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_species at 208 418
+typed into bitki_edit_species -> 'Kaktuscuk'
+keyboard hidden
+tap text=Never at 172 384
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_save at 260 54
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_add at 268 586
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_name at 208 542
+typed into bitki_edit_name -> 'Feslegen'
+keyboard hidden
+tap text=Never at 172 446
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_save at 260 54
+tap resource-id=com.dragony.bitkibakimi:id/bitki_task_done at 236 433
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_tabs at 230 135
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_search at 179 196
+typed into bitki_main_search -> 'kak'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_search_clear at 276 196
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_sort at 245 308
+tap resource-id=com.dragony.bitkibakimi:id/bitki_card_title at 87 481
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_water at 160 639
+NOT FOUND resource-id=com.dragony.bitkibakimi:id/bitki_plant_feed
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_more_care at 160 594
+tap text=Note at 186 526
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_note_input at 160 251
+typed into bitki_plant_note_input -> 'Yeni yaprak cikti'
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_note_save at 228 352
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_edit at 282 54
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_settings at 278 67
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_remind_time at 160 299
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_time_hh at 105 422
+typed into bitki_set_time_hh -> '08'
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_time_mm at 215 338
+typed into bitki_set_time_mm -> '30'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_time_ok at 218 497
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_seasonal at 260 544
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_test at 160 388
+Success
+Starting: Intent { cmp=com.dragony.bitkibakimi/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.bitkibakimi/.ui.MainActivity
+TotalTime: 1644
+WaitTime: 1648
+Complete
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_empty_add at 160 406
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_preset at 160 448
+tap resource-id=com.dragony.bitkibakimi:id/bitki_preset_search at 178 166
+typed into bitki_preset_search -> 'orki'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_preset_item at 160 583
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_name at 208 558
+typed into bitki_edit_name -> 'Salon Orkide'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_room at 208 475
+typed into bitki_edit_room -> 'Salon'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_water at 104 557
+water typed: '5'
+tap resource-id=com.dragony.bitkibakimi:id/bitki_dlg_ok at 220 392
+tap text=2 gün önce at 220 626
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_note at 160 551
+typed into bitki_edit_note -> 'Haftada bir kontrol'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_save at 253 54
+tap text=Allow at 160 360
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_add at 268 586
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_name at 208 558
+typed into bitki_edit_name -> 'Kaktus'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_species at 208 418
+typed into bitki_edit_species -> 'Kaktuscuk'
+keyboard hidden
+tap text=Hiç at 61 340
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_save at 253 54
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_add at 268 586
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_name at 208 558
+typed into bitki_edit_name -> 'Feslegen'
+keyboard hidden
+tap text=Hiç at 61 401
+tap resource-id=com.dragony.bitkibakimi:id/bitki_edit_save at 253 54
+tap resource-id=com.dragony.bitkibakimi:id/bitki_task_done at 238 433
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_tabs at 230 135
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_search at 179 196
+typed into bitki_main_search -> 'kak'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_search_clear at 276 196
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_sort at 231 308
+tap resource-id=com.dragony.bitkibakimi:id/bitki_card_title at 87 481
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_water at 160 639
+NOT FOUND resource-id=com.dragony.bitkibakimi:id/bitki_plant_feed
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_more_care at 160 594
+tap text=Not at 186 526
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_note_input at 160 251
+typed into bitki_plant_note_input -> 'Yeni yaprak cikti'
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_note_save at 228 352
+tap resource-id=com.dragony.bitkibakimi:id/bitki_plant_edit at 282 54
+tap resource-id=com.dragony.bitkibakimi:id/bitki_main_settings at 278 67
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_remind_time at 160 295
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_time_hh at 105 432
+typed into bitki_set_time_hh -> '08'
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_time_mm at 215 358
+typed into bitki_set_time_mm -> '30'
+keyboard hidden
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_time_ok at 218 507
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_seasonal at 260 559
+tap resource-id=com.dragony.bitkibakimi:id/bitki_set_test at 160 394
