@@ -37,8 +37,10 @@ PY
 }
 exists_id() { dump; grep -q "resource-id=\"$P:id/$1\"" smoke-out/ui.xml; }
 exists_text() { dump; grep -q "text=\"$1\"" smoke-out/ui.xml; }
-swipe_up() { adb shell input swipe 540 1500 540 700 400; sleep 1; }
-swipe_down() { adb shell input swipe 540 700 540 1500 400; sleep 1; }
+SZ=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1); W=${SZ%x*}; H=${SZ#*x}
+log "screen $W x $H"
+swipe_up() { adb shell input swipe $((W/2)) $((H*3/4)) $((W/2)) $((H/4)) 400; sleep 1; }
+swipe_down() { adb shell input swipe $((W/2)) $((H/4)) $((W/2)) $((H*3/4)) 400; sleep 1; }
 find_id() { for i in 1 2 3 4 5 6; do if exists_id "$1"; then return 0; fi; swipe_up; done; log "NOT FOUND after scroll $1"; return 1; }
 hide_kb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; log "keyboard hidden"; fi; }
 clear_field() { adb shell input keyevent 123; for i in $(seq 1 30); do adb shell input keyevent 67; done; }
@@ -54,7 +56,7 @@ for mode in no yes; do
   # 1) plant from a preset
   tap_id bitki_main_empty_add; shot edit-new-$mode 3
   tap_id bitki_edit_preset; shot preset-sheet-$mode 2
-  type_in bitki_preset_search "orki"
+  if [ $mode = yes ]; then type_in bitki_preset_search "orki"; else type_in bitki_preset_search "orch"; fi
   hide_kb; shot preset-search-$mode 1
   tap_id bitki_preset_item; shot edit-preset-$mode 2
   type_in bitki_edit_name "Salon Orkide"

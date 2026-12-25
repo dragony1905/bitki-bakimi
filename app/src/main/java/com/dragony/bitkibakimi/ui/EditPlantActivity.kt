@@ -270,9 +270,11 @@ class EditPlantActivity : BitkiBaseActivity() {
                 lp.bottomMargin = want
                 scroll.layoutParams = lp
             }
+            val bar = findViewById<View>(R.id.bitki_edit_topbar)
+            bar.setPadding(bars.left + side, bars.top + bitkiDp(8), bars.right + side, bitkiDp(10))
             content.setPadding(
                 bars.left + side,
-                bars.top,
+                bars.top + bitkiDp(70),
                 bars.right + side,
                 if (open) bitkiDp(28) else bars.bottom + bitkiDp(40),
             )
@@ -283,6 +285,12 @@ class EditPlantActivity : BitkiBaseActivity() {
     }
 
     private fun setUpChrome(e: BitkiPlant?) {
+        // Fixed top bar: fades from the window color into the form below it.
+        val base = bitkiColor(android.R.attr.colorBackground, Color.WHITE)
+        findViewById<View>(R.id.bitki_edit_topbar).background = android.graphics.drawable.GradientDrawable(
+            android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM,
+            intArrayOf(bitkiAlpha(base, 0.94f), bitkiAlpha(base, 0.80f), bitkiAlpha(base, 0f)),
+        )
         findViewById<TextView>(R.id.bitki_edit_heading)
             .setText(if (e == null) R.string.bitki_edit_new else R.string.bitki_edit_heading_edit)
         findViewById<ImageView>(R.id.bitki_edit_back).apply {
