@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add / edit plant screen and the ready-made plant sheet. Turkish: values-tr/ -->
+<resources>
+    <string name="bitki_edit_new">New plant</string>
+    <string name="bitki_edit_heading_edit">Edit plant</string>
+    <string name="bitki_edit_photo_cd">Photo or emoji of the plant. Tap to change the photo</string>
+    <string name="bitki_edit_photo_hint">Tap to add a photo, or pick an emoji</string>
+    <string name="bitki_edit_photo_choose">Choose photo</string>
+    <string name="bitki_edit_photo_remove">Remove photo</string>
+    <string name="bitki_edit_photo_preparing">Preparing…</string>
+    <string name="bitki_edit_photo_failed">Could not read that photo</string>
+    <string name="bitki_edit_emoji_cd">Emoji %1$s</string>
+
+    <string name="bitki_edit_section_preset">Ready-made plant</string>
+    <string name="bitki_edit_preset_row">Ready-made plant</string>
+    <string name="bitki_edit_preset_pick">Choose (optional)</string>
+    <string name="bitki_edit_preset_hint">Fills in typical care for the plant</string>
+    <string name="bitki_edit_preset_applied">Suggested care set</string>
+
+    <string name="bitki_edit_section_info">Details</string>
+    <string name="bitki_edit_name_label">Name</string>
+    <string name="bitki_edit_name_hint">e.g. Living room pothos</string>
+    <string name="bitki_edit_species_label">Species</string>
+    <string name="bitki_edit_species_hint">Optional</string>
+    <string name="bitki_edit_room_label">Room</string>
+    <string name="bitki_edit_room_hint">Optional</string>
+    <string name="bitki_edit_err_name">Give the plant a name</string>
+    <string name="bitki_edit_room_1">Living room</string>
+    <string name="bitki_edit_room_2">Kitchen</string>
+    <string name="bitki_edit_room_3">Bedroom</string>
+    <string name="bitki_edit_room_4">Balcony</string>
+    <string name="bitki_edit_room_5">Bathroom</string>
+    <string name="bitki_edit_room_6">Office</string>
+
+    <string name="bitki_edit_section_care">Care</string>
+    <string name="bitki_edit_water">Watering</string>
+    <string name="bitki_edit_feed">Fertilizing</string>
+    <string name="bitki_edit_water_switch_cd">Watering schedule</string>
+    <string name="bitki_edit_feed_switch_cd">Fertilizing schedule</string>
+    <string name="bitki_edit_water_title">Water every how many days?</string>
+    <string name="bitki_edit_feed_title">Fertilize every how many days?</string>
+    <string name="bitki_edit_last_water">Last watered</string>
+    <string name="bitki_edit_last_feed">Last fertilized</string>
+    <string name="bitki_edit_ago_today">Today</string>
+    <string name="bitki_edit_ago_yesterday">Yesterday</string>
+    <string name="bitki_edit_ago_week">1 week ago</string>
+    <string name="bitki_edit_ago_other">Other…</string>
+    <string name="bitki_edit_ago_title">How many days ago?</string>
+    <string name="bitki_edit_light">Light</string>
+    <string name="bitki_edit_light_low">Low</string>
+    <string name="bitki_edit_light_medium">Medium</string>
+    <string name="bitki_edit_light_bright">Bright</string>
+    <string name="bitki_edit_light_direct">Sun</string>
+    <string name="bitki_edit_remind">Remind me</string>
+    <string name="bitki_edit_remind_sub">Show in the daily reminder</string>
+
+    <string name="bitki_edit_section_notes">Notes</string>
+    <string name="bitki_edit_note_hint">Where it came from, what it likes…</string>
+
+    <string name="bitki_edit_delete">Delete plant</string>
+    <string name="bitki_edit_delete_title">Delete this plant?</string>
+    <string name="bitki_edit_delete_message">%1$s and its care history will be deleted.</string>
+    <string name="bitki_edit_discard_title">Discard changes?</string>
+    <string name="bitki_edit_discard_message">What you changed here will not be saved.</string>
+    <string name="bitki_edit_discard_confirm">Discard</string>
+
+    <!-- Ready-made plant sheet -->
+    <string name="bitki_preset_title">Choose a plant</string>
+    <string name="bitki_preset_search_hint">Search plants</string>
+    <string name="bitki_preset_clear">Clear search</string>
+    <string name="bitki_preset_none">No ready-made plant</string>
+    <string name="bitki_preset_none_sub">I\'ll set the care myself</string>
+    <string name="bitki_preset_empty">No plant matches</string>
+    <!-- "💧 Every 7 days · ☀️ Bright, indirect" -->
+    <string name="bitki_preset_care">💧 %1$s · %2$s %3$s</string>
+</resources>

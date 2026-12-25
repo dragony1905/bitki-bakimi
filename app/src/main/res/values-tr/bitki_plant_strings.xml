@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bitki ayrıntı ekranı (PlantActivity) -->
+<resources>
+    <string name="bitki_plant_photo_desc">%1$s fotoğrafı</string>
+    <string name="bitki_plant_light_desc">Işık: %1$s</string>
+
+    <!-- Bakım kartları -->
+    <string name="bitki_plant_water_title">Sulama</string>
+    <string name="bitki_plant_feed_title">Gübre</string>
+    <string name="bitki_plant_action_water">Suladım</string>
+    <string name="bitki_plant_action_feed">Gübreledim</string>
+    <string name="bitki_plant_last">Son: %1$s</string>
+    <string name="bitki_plant_last_never">Henüz yapılmadı</string>
+    <string name="bitki_plant_set_in_edit">Planı Düzenle\'den ayarla</string>
+    <string name="bitki_plant_done_today">Bugün yapıldı</string>
+
+    <!-- Başka bakım -->
+    <string name="bitki_plant_more_care">Başka bakım ekle</string>
+
+    <!-- Bakım ipucu -->
+    <string name="bitki_plant_tip_title">Bakım ipucu</string>
+    <string name="bitki_plant_suggested">Önerilen: %1$s</string>
+    <plurals name="bitki_plant_sugg_water">
+        <item quantity="one">her gün sulama</item>
+        <item quantity="other">%d günde bir sulama</item>
+    </plurals>
+    <plurals name="bitki_plant_sugg_feed">
+        <item quantity="one">her gün gübre</item>
+        <item quantity="other">%d günde bir gübre</item>
+    </plurals>
+
+    <!-- Geçmiş -->
+    <string name="bitki_plant_today">Bugün</string>
+    <string name="bitki_plant_yesterday">Dün</string>
+    <string name="bitki_plant_history_empty">Henüz bakım kaydı yok</string>
+    <string name="bitki_plant_show_all">Tümünü göster</string>
+    <string name="bitki_plant_show_less">Daha az göster</string>
+    <plurals name="bitki_plant_entries">
+        <item quantity="one">%d kayıt</item>
+        <item quantity="other">%d kayıt</item>
+    </plurals>
+    <string name="bitki_plant_entry_options">Kayıt seçenekleri</string>
+    <string name="bitki_plant_entry_delete_title">Bu kayıt silinsin mi?</string>
+    <string name="bitki_plant_entry_delete_msg">%1$s · %2$s, %3$s</string>
+    <string name="bitki_plant_entry_deleted">Kayıt silindi</string>
+
+    <!-- Not penceresi -->
+    <string name="bitki_plant_note_title">Not ekle</string>
+    <string name="bitki_plant_note_hint">Yeni yaprak, haşere, balkona taşındı…</string>
+    <string name="bitki_plant_note_saved">Not kaydedildi</string>
+</resources>

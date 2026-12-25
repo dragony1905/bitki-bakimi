@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ids given in code to the settings rows / switches that SettingsActivity inflates (for tests and TalkBack tools). -->
+<resources>
+    <item name="bitki_set_remind" type="id" />
+    <item name="bitki_set_remind_time" type="id" />
+    <item name="bitki_set_notif_warning" type="id" />
+    <item name="bitki_set_test" type="id" />
+    <item name="bitki_set_seasonal" type="id" />
+    <item name="bitki_set_soon" type="id" />
+    <item name="bitki_set_backup" type="id" />
+    <item name="bitki_set_restore" type="id" />
+    <item name="bitki_set_reset" type="id" />
+    <item name="bitki_set_source_row" type="id" />
+</resources>

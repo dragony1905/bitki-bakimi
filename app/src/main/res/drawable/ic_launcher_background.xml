@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fresh leaf gradient (lime -> green -> deep green) with soft glow blobs and a glossy glass highlight. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- base gradient -->
+    <path android:pathData="M0,0H108V108H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="10"
+                android:startY="0"
+                android:endX="98"
+                android:endY="108">
+                <item android:offset="0" android:color="#FF84CC16" />
+                <item android:offset="0.5" android:color="#FF22C55E" />
+                <item android:offset="1" android:color="#FF16A34A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- lime glow blob, top right -->
+    <path android:pathData="M84,52a32,32 0,1 0,0 -64a32,32 0,1 0,0 64z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="84"
+                android:centerY="20"
+                android:gradientRadius="32">
+                <item android:offset="0" android:color="#66ECFCCB" />
+                <item android:offset="1" android:color="#00ECFCCB" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- emerald glow blob, bottom left -->
+    <path android:pathData="M18,126a36,36 0,1 0,0 -72a36,36 0,1 0,0 72z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="18"
+                android:centerY="90"
+                android:gradientRadius="36">
+                <item android:offset="0" android:color="#5510B981" />
+                <item android:offset="1" android:color="#0010B981" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- glossy glass highlight across the top -->
+    <path android:pathData="M-10,0H118V40C92,52 16,52 -10,40Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="0"
+                android:endX="54"
+                android:endY="50">
+                <item android:offset="0" android:color="#4DFFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

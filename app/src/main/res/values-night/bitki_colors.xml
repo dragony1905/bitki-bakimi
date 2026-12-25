@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gun night palette (overrides values/bitki_colors.xml). -->
+<resources>
+    <color name="bitki_bg_top">#FF0C0E16</color>
+    <color name="bitki_bg_bottom">#FF05060A</color>
+    <color name="bitki_glass_fill">#1FFFFFFF</color>
+    <color name="bitki_glass_stroke">#2EFFFFFF</color>
+    <color name="bitki_glass_sheen">#26FFFFFF</color>
+    <color name="bitki_glass_pressed">#1FFFFFFF</color>
+    <color name="bitki_track_fill">#1AFFFFFF</color>
+    <color name="bitki_thumb_fill">#FF3A3B42</color>
+    <color name="bitki_text_primary">#FFF5F6FA</color>
+    <color name="bitki_text_muted">#FF9EA2B0</color>
+    <color name="bitki_surface">#FF0C0E16</color>
+    <color name="bitki_on_surface">#FFF5F6FA</color>
+
+    <color name="bitki_acc_leaf_blob_1">#6616A34A</color>
+    <color name="bitki_acc_leaf_blob_2">#6684CC16</color>
+    <color name="bitki_acc_leaf_blob_3">#6614B8A6</color>
+    <color name="bitki_acc_leaf_blob_4">#66FACC15</color>
+    <color name="bitki_acc_ocean_blob_1">#662563EB</color>
+    <color name="bitki_acc_ocean_blob_2">#6606B6D4</color>
+    <color name="bitki_acc_ocean_blob_3">#66818CF8</color>
+    <color name="bitki_acc_ocean_blob_4">#6638BDF8</color>
+    <color name="bitki_acc_teal_blob_1">#660D9488</color>
+    <color name="bitki_acc_teal_blob_2">#6634D399</color>
+    <color name="bitki_acc_teal_blob_3">#6622D3EE</color>
+    <color name="bitki_acc_teal_blob_4">#66A3E635</color>
+    <color name="bitki_acc_lavender_blob_1">#667C3AED</color>
+    <color name="bitki_acc_lavender_blob_2">#66EC4899</color>
+    <color name="bitki_acc_lavender_blob_3">#666366F1</color>
+    <color name="bitki_acc_lavender_blob_4">#66C084FC</color>
+    <color name="bitki_acc_rose_blob_1">#66E11D48</color>
+    <color name="bitki_acc_rose_blob_2">#66F472B6</color>
+    <color name="bitki_acc_rose_blob_3">#66FB923C</color>
+    <color name="bitki_acc_rose_blob_4">#66A855F7</color>
+    <color name="bitki_acc_sunset_blob_1">#66EA580C</color>
+    <color name="bitki_acc_sunset_blob_2">#66F59E0B</color>
+    <color name="bitki_acc_sunset_blob_3">#66EF4444</color>
+    <color name="bitki_acc_sunset_blob_4">#66F472B6</color>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings screen (SettingsActivity). Turkish: values-tr/bitki_settings_strings.xml -->
+<resources>
+    <string name="bitki_set_title">Settings</string>
+
+    <string name="bitki_set_section_appearance">Appearance</string>
+    <string name="bitki_set_theme_system">System</string>
+    <string name="bitki_set_theme_light">Light</string>
+    <string name="bitki_set_theme_dark">Dark</string>
+    <string name="bitki_set_theme_black">Pure black</string>
+    <string name="bitki_set_theme_white">Pure white</string>
+    <string name="bitki_set_accent">Accent color</string>
+    <string name="bitki_set_accent_leaf">Leaf</string>
+    <string name="bitki_set_accent_ocean">Ocean</string>
+    <string name="bitki_set_accent_teal">Teal</string>
+    <string name="bitki_set_accent_lavender">Lavender</string>
+    <string name="bitki_set_accent_rose">Rose</string>
+    <string name="bitki_set_accent_sunset">Sunset</string>
+
+    <string name="bitki_set_section_language">Language</string>
+    <string name="bitki_set_lang_system">System</string>
+    <string name="bitki_set_lang_tr" translatable="false">Türkçe</string>
+    <string name="bitki_set_lang_en" translatable="false">English</string>
+
+    <string name="bitki_set_section_reminders">Reminders</string>
+    <string name="bitki_set_remind">Daily reminder</string>
+    <string name="bitki_set_remind_sub">One notification a day for the plants to water</string>
+    <string name="bitki_set_remind_time">Reminder time</string>
+    <string name="bitki_set_remind_time_sub">Only sent on days when a plant needs care</string>
+    <string name="bitki_set_notif_off">Notifications are off — turn on</string>
+    <string name="bitki_set_notif_off_sub">Reminders can\'t reach you until notifications are allowed</string>
+    <string name="bitki_set_test">Send a test notification</string>
+    <string name="bitki_set_test_sub">See what the daily reminder looks like</string>
+    <string name="bitki_set_test_sent">Test notification sent</string>
+    <string name="bitki_set_test_failed">Notifications are off for this app</string>
+    <string name="bitki_set_turn_on">Turn on</string>
+    <string name="bitki_set_remind_on_blocked">Reminder is on, but notifications are off</string>
+
+    <string name="bitki_set_time_title">Reminder time</string>
+    <string name="bitki_set_time_message">Pick a time or type your own</string>
+    <string name="bitki_set_time_hour">Hour</string>
+    <string name="bitki_set_time_minute">Minute</string>
+    <string name="bitki_set_time_hour_hint">HH</string>
+    <string name="bitki_set_time_minute_hint">MM</string>
+    <string name="bitki_set_time_invalid">Type a time between 00:00 and 23:59</string>
+    <string name="bitki_set_time_saved">Reminder set for %1$s</string>
+
+    <string name="bitki_set_section_watering">Watering</string>
+    <string name="bitki_set_seasonal">Adjust for the season</string>
+    <string name="bitki_set_seasonal_sub">Waters less often in winter (Dec–Feb) and more often in summer (Jun–Aug)</string>
+    <string name="bitki_set_soon">Coming up shows</string>
+    <string name="bitki_set_soon_sub">How many days ahead the Today screen looks</string>
+
+    <string name="bitki_set_section_data">Data</string>
+    <string name="bitki_set_backup">Back up</string>
+    <string name="bitki_set_backup_sub">Save all your plants, their care history and photos to a file</string>
+    <string name="bitki_set_backup_done">Backup saved</string>
+    <string name="bitki_set_backup_failed">Couldn\'t save the backup</string>
+    <string name="bitki_set_restore">Restore from backup</string>
+    <string name="bitki_set_restore_sub">Adds the plants in a backup file; ones already here are updated</string>
+    <plurals name="bitki_set_restore_done">
+        <item quantity="one">%d plant restored</item>
+        <item quantity="other">%d plants restored</item>
+    </plurals>
+    <string name="bitki_set_restore_invalid">This isn\'t a backup file</string>
+    <string name="bitki_set_restore_failed">Couldn\'t read the file</string>
+    <string name="bitki_set_reset">Delete all plants</string>
+    <string name="bitki_set_reset_title">Delete all plants?</string>
+    <string name="bitki_set_reset_message">All plants, their care history and photos will be deleted. This can\'t be undone.</string>
+    <string name="bitki_set_cancel">Cancel</string>
+    <string name="bitki_set_delete">Delete</string>
+    <string name="bitki_set_reset_done">All plants deleted</string>
+    <plurals name="bitki_set_storage_photos">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+
+    <string name="bitki_set_section_about">About</string>
+    <string name="bitki_set_version">Version</string>
+    <string name="bitki_set_source">Source code on GitHub</string>
+    <string name="bitki_set_source_sub">Free and open source</string>
+    <string name="bitki_set_data_local">Your data stays on this phone; the app has no internet permission.</string>
+    <string name="bitki_set_open_failed">Couldn\'t open this screen</string>
+</resources>

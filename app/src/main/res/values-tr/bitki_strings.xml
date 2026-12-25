@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bitki_title">Bitkilerim</string>
+    <string name="bitki_back">Geri</string>
+    <string name="bitki_selected">%1$s, seçili</string>
+    <string name="bitki_settings">Ayarlar</string>
+    <string name="bitki_add">Bitki ekle</string>
+    <string name="bitki_on">Açık</string>
+    <string name="bitki_off">Kapalı</string>
+    <string name="bitki_save">Kaydet</string>
+    <string name="bitki_saved">Kaydedildi</string>
+    <string name="bitki_cancel">Vazgeç</string>
+    <string name="bitki_delete">Sil</string>
+    <string name="bitki_edit">Düzenle</string>
+    <string name="bitki_done">Bitti</string>
+    <string name="bitki_close">Kapat</string>
+    <string name="bitki_undo">Geri al</string>
+    <string name="bitki_deleted">Bitki silindi</string>
+    <string name="bitki_notes">Notlar</string>
+    <string name="bitki_photo">Fotoğraf</string>
+    <string name="bitki_room">Oda</string>
+    <string name="bitki_no_room">Oda yok</string>
+    <string name="bitki_species">Tür</string>
+    <string name="bitki_light">Işık</string>
+    <string name="bitki_history">Bakım geçmişi</string>
+    <string name="bitki_dlg_ok">Tamam</string>
+    <string name="bitki_dlg_number_desc">Sayı</string>
+    <string name="bitki_dlg_range">%1$d ile %2$d arası</string>
+
+    <string name="bitki_care_water">Sula</string>
+    <string name="bitki_care_feed">Gübrele</string>
+    <string name="bitki_care_mist">Püskürt</string>
+    <string name="bitki_care_repot">Saksı değiştir</string>
+    <string name="bitki_care_prune">Buda</string>
+    <string name="bitki_care_rotate">Çevir</string>
+    <string name="bitki_care_note">Not</string>
+    <string name="bitki_care_water_done">Sulandı</string>
+    <string name="bitki_care_feed_done">Gübrelendi</string>
+    <string name="bitki_care_mist_done">Püskürtüldü</string>
+    <string name="bitki_care_repot_done">Saksısı değişti</string>
+    <string name="bitki_care_prune_done">Budandı</string>
+    <string name="bitki_care_rotate_done">Çevrildi</string>
+    <string name="bitki_care_note_done">Not</string>
+    <string name="bitki_care_logged">%1$s: %2$s</string>
+
+    <string name="bitki_light_low">Az ışık</string>
+    <string name="bitki_light_medium">Orta ışık</string>
+    <string name="bitki_light_bright">Bol, dolaylı ışık</string>
+    <string name="bitki_light_direct">Doğrudan güneş</string>
+
+    <string name="bitki_due_today">Bugün</string>
+    <string name="bitki_due_tomorrow">Yarın</string>
+    <string name="bitki_never">Hiç</string>
+    <string name="bitki_today_word">bugün</string>
+    <string name="bitki_yesterday_word">dün</string>
+    <string name="bitki_no_schedule">Plan yok</string>
+    <string name="bitki_water_today">Bugün sulanacak</string>
+    <string name="bitki_feed_today">Bugün gübrelenecek</string>
+    <plurals name="bitki_in_days">
+        <item quantity="one">%d gün sonra</item>
+        <item quantity="other">%d gün sonra</item>
+    </plurals>
+    <plurals name="bitki_days_late">
+        <item quantity="one">%d gün gecikti</item>
+        <item quantity="other">%d gün gecikti</item>
+    </plurals>
+    <plurals name="bitki_days_ago">
+        <item quantity="one">%d gün önce</item>
+        <item quantity="other">%d gün önce</item>
+    </plurals>
+    <plurals name="bitki_every_days">
+        <item quantity="one">Her gün</item>
+        <item quantity="other">%d günde bir</item>
+    </plurals>
+    <plurals name="bitki_days_unit">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+    <plurals name="bitki_plant_count">
+        <item quantity="one">%d bitki</item>
+        <item quantity="other">%d bitki</item>
+    </plurals>
+    <string name="bitki_days_suffix">gün</string>
+    <string name="bitki_season_winter">Kış: %2$d yerine %1$d günde bir sulanıyor</string>
+    <string name="bitki_season_summer">Yaz: %2$d yerine %1$d günde bir sulanıyor</string>
+
+    <string name="bitki_channel">Bakım hatırlatmaları</string>
+    <string name="bitki_channel_desc">Günde bir kez: bugün sulanacak veya gübrelenecek bitkiler</string>
+    <plurals name="bitki_notif_title">
+        <item quantity="one">Bugün %d bitki seni bekliyor</item>
+        <item quantity="other">Bugün %d bitki seni bekliyor</item>
+    </plurals>
+    <string name="bitki_notif_water">sula</string>
+    <string name="bitki_notif_feed">gübrele</string>
+    <string name="bitki_notif_all_done">Hepsini yaptım</string>
+    <string name="bitki_notif_test">Hatırlatmalar çalışıyor. Bakım hatırlatması almak için bir bitki ekle.</string>
+
+    <string name="bitki_p_pothos">Salon sarmaşığı (Pothos)</string>
+    <string name="bitki_p_monstera">Deve tabanı (Monstera)</string>
+    <string name="bitki_p_succulent">Sukulent</string>
+    <string name="bitki_p_cactus">Kaktüs</string>
+    <string name="bitki_p_orchid">Orkide</string>
+    <string name="bitki_p_snake">Paşa kılıcı</string>
+    <string name="bitki_p_zz">Zamia (ZZ bitkisi)</string>
+    <string name="bitki_p_peace_lily">Barış çiçeği</string>
+    <string name="bitki_p_rubber">Kauçuk</string>
+    <string name="bitki_p_ficus">Benjamin</string>
+    <string name="bitki_p_aloe">Aloe vera</string>
+    <string name="bitki_p_spider">Kurdele çiçeği</string>
+    <string name="bitki_p_violet">Afrika menekşesi</string>
+    <string name="bitki_p_geranium">Sardunya</string>
+    <string name="bitki_p_dieffenbachia">Difenbahya</string>
+    <string name="bitki_p_yucca">Yuka</string>
+    <string name="bitki_p_basil">Fesleğen</string>
+    <string name="bitki_p_rosemary">Biberiye</string>
+    <string name="bitki_p_lavender">Lavanta</string>
+    <string name="bitki_p_fern">Eğrelti otu</string>
+
+    <string name="bitki_tip_pothos">Toprağın üst 2–3 cm\'si kuruyunca sula. Sararan yapraklar genelde fazla suyu gösterir.</string>
+    <string name="bitki_tip_monstera">Bol ama dolaylı ışık sever. Sulamalar arasında toprağın üstü kurusun, yaprakları ara ara sil.</string>
+    <string name="bitki_tip_succulent">Bolca sula, sonra toprak tamamen kurusun. Kışın çok daha az sula.</string>
+    <string name="bitki_tip_cactus">Bol güneş, çok az su ister. Kışın ayda bir kez sulamak yeter.</string>
+    <string name="bitki_tip_orchid">Köklerini 10–15 dakika suda beklet, sonra suyunu iyice süz. Kökler gümüşi renge dönünce sulama zamanıdır.</string>
+    <string name="bitki_tip_snake">Çok kolay: az ışığa ve kuru toprağa dayanır. Asıl tehlike fazla sulamaktır.</string>
+    <string name="bitki_tip_zz">Suyu köklerinde saklar. Sadece toprak tamamen kuruyunca sula.</string>
+    <string name="bitki_tip_peace_lily">Susayınca yapraklarını düşürür, sulayınca kısa sürede toparlanır. Doğrudan güneşten uzak tut.</string>
+    <string name="bitki_tip_rubber">Aydınlık yerde tut, toprağın üstü kuruyunca sula, yapraklarının tozunu sil.</string>
+    <string name="bitki_tip_ficus">Yer değiştirmeyi ve cereyanı sevmez. Aydınlık bir yerde sabit tut, düzenli sula.</string>
+    <string name="bitki_tip_aloe">Güneşi sever. Sulamalar arasında toprak tamamen kurusun.</string>
+    <string name="bitki_tip_spider">Toprağı hafif nemli tut. Yaprak uçlarının kahverengileşmesi sert musluk suyundan olabilir.</string>
+    <string name="bitki_tip_violet">Alttan sula, yapraklarına su değdirme. Doğrudan güneş olmadan bol ışık sever.</string>
+    <string name="bitki_tip_geranium">Bol güneş ister. Solan çiçekleri koparırsan yenileri açar.</string>
+    <string name="bitki_tip_dieffenbachia">Toprağı hafif nemli tut. Özsuyu cildi tahriş eder; evcil hayvan ve çocuklardan uzak tut.</string>
+    <string name="bitki_tip_yucca">Dayanıklıdır, kuraklığa iyi gelir. Toprak birkaç cm derine kadar kuruyunca sula.</string>
+    <string name="bitki_tip_basil">Toprağı nemli, bitkiyi güneşte tut. Uçlarını koparırsan gürleşir.</string>
+    <string name="bitki_tip_rosemary">Güneşi ve süzek toprağı sever. Sulamalar arasında biraz kurusun.</string>
+    <string name="bitki_tip_lavender">Tam güneş ve kuru kök ister. Fazla su, az sudan daha kötüdür.</string>
+    <string name="bitki_tip_fern">Nem sever: toprağı nemli tut, yapraklarına sık sık su püskürt.</string>
+</resources>

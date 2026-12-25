@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Plant Care theme. Light/dark comes from values / values-night colors. At runtime
+         BitkiTheme.apply() adds one accent overlay (ThemeOverlay.Bitki.Ocean ...) and, for the plain
+         modes, ThemeOverlay.Bitki.Black / .White. -->
+    <style name="Theme.Bitki" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bitki_acc_leaf</item>
+        <item name="colorOnPrimary">@color/bitki_white</item>
+        <item name="colorSecondary">@color/bitki_acc_leaf_2</item>
+        <item name="colorOnSecondary">@color/bitki_white</item>
+        <item name="android:colorBackground">@color/bitki_surface</item>
+        <item name="colorSurface">@color/bitki_surface</item>
+        <item name="colorOnSurface">@color/bitki_on_surface</item>
+        <item name="colorOnBackground">@color/bitki_on_surface</item>
+        <item name="android:textColorPrimary">@color/bitki_text_primary</item>
+        <item name="android:textColorSecondary">@color/bitki_text_muted</item>
+        <item name="android:textColorHint">@color/bitki_text_muted</item>
+
+        <item name="bitki_glassFill">@color/bitki_glass_fill</item>
+        <item name="bitki_glassStroke">@color/bitki_glass_stroke</item>
+        <item name="bitki_glassSheen">@color/bitki_glass_sheen</item>
+        <item name="bitki_glassPressed">@color/bitki_glass_pressed</item>
+        <item name="bitki_trackFill">@color/bitki_track_fill</item>
+        <item name="bitki_thumbFill">@color/bitki_thumb_fill</item>
+        <item name="bitki_textPrimary">@color/bitki_text_primary</item>
+        <item name="bitki_textMuted">@color/bitki_text_muted</item>
+        <item name="bitki_accent">@color/bitki_acc_ocean</item>
+        <item name="bitki_accent2">@color/bitki_acc_ocean_2</item>
+        <item name="bitki_blob1">@color/bitki_acc_ocean_blob_1</item>
+        <item name="bitki_blob2">@color/bitki_acc_ocean_blob_2</item>
+        <item name="bitki_blob3">@color/bitki_acc_ocean_blob_3</item>
+        <item name="bitki_blob4">@color/bitki_acc_ocean_blob_4</item>
+        <item name="bitki_showBlobs">true</item>
+
+        <!-- Inter everywhere -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+
+        <!-- Edge-to-edge: soft gradient window, transparent system bars -->
+        <item name="android:windowBackground">@drawable/bitki_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/bitki_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/bitki_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Bitki.Leaf" parent="">
+        <item name="colorPrimary">@color/bitki_acc_leaf</item>
+        <item name="colorOnPrimary">@color/bitki_white</item>
+        <item name="colorSecondary">@color/bitki_acc_leaf_2</item>
+        <item name="bitki_accent">@color/bitki_acc_leaf</item>
+        <item name="bitki_accent2">@color/bitki_acc_leaf_2</item>
+        <item name="bitki_blob1">@color/bitki_acc_leaf_blob_1</item>
+        <item name="bitki_blob2">@color/bitki_acc_leaf_blob_2</item>
+        <item name="bitki_blob3">@color/bitki_acc_leaf_blob_3</item>
+        <item name="bitki_blob4">@color/bitki_acc_leaf_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Bitki.Ocean" parent="">
+        <item name="colorPrimary">@color/bitki_acc_ocean</item>
+        <item name="colorOnPrimary">@color/bitki_white</item>
+        <item name="colorSecondary">@color/bitki_acc_ocean_2</item>
+        <item name="bitki_accent">@color/bitki_acc_ocean</item>
+        <item name="bitki_accent2">@color/bitki_acc_ocean_2</item>
+        <item name="bitki_blob1">@color/bitki_acc_ocean_blob_1</item>
+        <item name="bitki_blob2">@color/bitki_acc_ocean_blob_2</item>
+        <item name="bitki_blob3">@color/bitki_acc_ocean_blob_3</item>
+        <item name="bitki_blob4">@color/bitki_acc_ocean_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Bitki.Teal" parent="">
+        <item name="colorPrimary">@color/bitki_acc_teal</item>
+        <item name="colorOnPrimary">@color/bitki_white</item>
+        <item name="colorSecondary">@color/bitki_acc_teal_2</item>
+        <item name="bitki_accent">@color/bitki_acc_teal</item>
+        <item name="bitki_accent2">@color/bitki_acc_teal_2</item>
+        <item name="bitki_blob1">@color/bitki_acc_teal_blob_1</item>
+        <item name="bitki_blob2">@color/bitki_acc_teal_blob_2</item>
+        <item name="bitki_blob3">@color/bitki_acc_teal_blob_3</item>
+        <item name="bitki_blob4">@color/bitki_acc_teal_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Bitki.Lavender" parent="">
+        <item name="colorPrimary">@color/bitki_acc_lavender</item>
+        <item name="colorOnPrimary">@color/bitki_white</item>
+        <item name="colorSecondary">@color/bitki_acc_lavender_2</item>
+        <item name="bitki_accent">@color/bitki_acc_lavender</item>
+        <item name="bitki_accent2">@color/bitki_acc_lavender_2</item>
+        <item name="bitki_blob1">@color/bitki_acc_lavender_blob_1</item>
+        <item name="bitki_blob2">@color/bitki_acc_lavender_blob_2</item>
+        <item name="bitki_blob3">@color/bitki_acc_lavender_blob_3</item>
+        <item name="bitki_blob4">@color/bitki_acc_lavender_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Bitki.Rose" parent="">
+        <item name="colorPrimary">@color/bitki_acc_rose</item>
+        <item name="colorOnPrimary">@color/bitki_white</item>
+        <item name="colorSecondary">@color/bitki_acc_rose_2</item>
+        <item name="bitki_accent">@color/bitki_acc_rose</item>
+        <item name="bitki_accent2">@color/bitki_acc_rose_2</item>
+        <item name="bitki_blob1">@color/bitki_acc_rose_blob_1</item>
+        <item name="bitki_blob2">@color/bitki_acc_rose_blob_2</item>
+        <item name="bitki_blob3">@color/bitki_acc_rose_blob_3</item>
+        <item name="bitki_blob4">@color/bitki_acc_rose_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Bitki.Sunset" parent="">
+        <item name="colorPrimary">@color/bitki_acc_sunset</item>
+        <item name="colorOnPrimary">@color/bitki_white</item>
+        <item name="colorSecondary">@color/bitki_acc_sunset_2</item>
+        <item name="bitki_accent">@color/bitki_acc_sunset</item>
+        <item name="bitki_accent2">@color/bitki_acc_sunset_2</item>
+        <item name="bitki_blob1">@color/bitki_acc_sunset_blob_1</item>
+        <item name="bitki_blob2">@color/bitki_acc_sunset_blob_2</item>
+        <item name="bitki_blob3">@color/bitki_acc_sunset_blob_3</item>
+        <item name="bitki_blob4">@color/bitki_acc_sunset_blob_4</item>
+    </style>
+
+    <!-- Pure black: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Bitki.Black" parent="">
+        <item name="android:windowBackground">@color/bitki_plain_black_window</item>
+        <item name="android:colorBackground">@color/bitki_plain_black_window</item>
+        <item name="colorSurface">@color/bitki_plain_black_window</item>
+        <item name="colorOnSurface">@color/bitki_plain_black_text</item>
+        <item name="colorOnBackground">@color/bitki_plain_black_text</item>
+        <item name="android:textColorPrimary">@color/bitki_plain_black_text</item>
+        <item name="android:textColorSecondary">@color/bitki_plain_black_muted</item>
+        <item name="android:textColorHint">@color/bitki_plain_black_muted</item>
+        <item name="bitki_glassFill">@color/bitki_plain_black_card</item>
+        <item name="bitki_glassStroke">@color/bitki_plain_black_stroke</item>
+        <item name="bitki_glassSheen">@color/bitki_transparent</item>
+        <item name="bitki_glassPressed">@color/bitki_plain_black_pressed</item>
+        <item name="bitki_trackFill">@color/bitki_plain_black_track</item>
+        <item name="bitki_thumbFill">@color/bitki_plain_black_thumb</item>
+        <item name="bitki_textPrimary">@color/bitki_plain_black_text</item>
+        <item name="bitki_textMuted">@color/bitki_plain_black_muted</item>
+        <item name="bitki_blob1">@color/bitki_transparent</item>
+        <item name="bitki_blob2">@color/bitki_transparent</item>
+        <item name="bitki_blob3">@color/bitki_transparent</item>
+        <item name="bitki_blob4">@color/bitki_transparent</item>
+        <item name="bitki_showBlobs">false</item>
+    </style>
+
+    <!-- Pure white: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Bitki.White" parent="">
+        <item name="android:windowBackground">@color/bitki_plain_white_window</item>
+        <item name="android:colorBackground">@color/bitki_plain_white_window</item>
+        <item name="colorSurface">@color/bitki_plain_white_window</item>
+        <item name="colorOnSurface">@color/bitki_plain_white_text</item>
+        <item name="colorOnBackground">@color/bitki_plain_white_text</item>
+        <item name="android:textColorPrimary">@color/bitki_plain_white_text</item>
+        <item name="android:textColorSecondary">@color/bitki_plain_white_muted</item>
+        <item name="android:textColorHint">@color/bitki_plain_white_muted</item>
+        <item name="bitki_glassFill">@color/bitki_plain_white_card</item>
+        <item name="bitki_glassStroke">@color/bitki_plain_white_stroke</item>
+        <item name="bitki_glassSheen">@color/bitki_transparent</item>
+        <item name="bitki_glassPressed">@color/bitki_plain_white_pressed</item>
+        <item name="bitki_trackFill">@color/bitki_plain_white_track</item>
+        <item name="bitki_thumbFill">@color/bitki_plain_white_thumb</item>
+        <item name="bitki_textPrimary">@color/bitki_plain_white_text</item>
+        <item name="bitki_textMuted">@color/bitki_plain_white_muted</item>
+        <item name="bitki_blob1">@color/bitki_transparent</item>
+        <item name="bitki_blob2">@color/bitki_transparent</item>
+        <item name="bitki_blob3">@color/bitki_transparent</item>
+        <item name="bitki_blob4">@color/bitki_transparent</item>
+        <item name="bitki_showBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text styles (Inter) ===================== -->
+    <style name="Bitki.Text" parent="">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">?attr/bitki_textPrimary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="Bitki.Text.LargeTitle">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Bitki.Text.Section">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">?attr/bitki_textMuted</item>
+    </style>
+    <style name="Bitki.Text.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="Bitki.Text.Body">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Bitki.Text.Muted">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/bitki_textMuted</item>
+    </style>
+    <style name="Bitki.Text.Counter">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <!-- Glass card container; the background is set from code (BitkiGlass.card) -->
+    <style name="Bitki.Card" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+</resources>

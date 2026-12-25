@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared words. Each screen keeps its own file (bitki_main_strings.xml, ...). Turkish: values-tr/ -->
+<resources>
+    <string name="bitki_title">My plants</string>
+    <string name="bitki_back">Back</string>
+    <string name="bitki_selected">%1$s, selected</string>
+    <string name="bitki_settings">Settings</string>
+    <string name="bitki_add">Add plant</string>
+    <string name="bitki_on">On</string>
+    <string name="bitki_off">Off</string>
+    <string name="bitki_save">Save</string>
+    <string name="bitki_saved">Saved</string>
+    <string name="bitki_cancel">Cancel</string>
+    <string name="bitki_delete">Delete</string>
+    <string name="bitki_edit">Edit</string>
+    <string name="bitki_done">Done</string>
+    <string name="bitki_close">Close</string>
+    <string name="bitki_undo">Undo</string>
+    <string name="bitki_deleted">Plant deleted</string>
+    <string name="bitki_notes">Notes</string>
+    <string name="bitki_photo">Photo</string>
+    <string name="bitki_room">Room</string>
+    <string name="bitki_no_room">No room</string>
+    <string name="bitki_species">Species</string>
+    <string name="bitki_light">Light</string>
+    <string name="bitki_history">Care history</string>
+    <string name="bitki_dlg_ok">OK</string>
+    <string name="bitki_dlg_number_desc">Number</string>
+    <string name="bitki_dlg_range">From %1$d to %2$d</string>
+
+    <!-- Care kinds -->
+    <string name="bitki_care_water">Water</string>
+    <string name="bitki_care_feed">Fertilize</string>
+    <string name="bitki_care_mist">Mist</string>
+    <string name="bitki_care_repot">Repot</string>
+    <string name="bitki_care_prune">Prune</string>
+    <string name="bitki_care_rotate">Rotate</string>
+    <string name="bitki_care_note">Note</string>
+    <string name="bitki_care_water_done">Watered</string>
+    <string name="bitki_care_feed_done">Fertilized</string>
+    <string name="bitki_care_mist_done">Misted</string>
+    <string name="bitki_care_repot_done">Repotted</string>
+    <string name="bitki_care_prune_done">Pruned</string>
+    <string name="bitki_care_rotate_done">Rotated</string>
+    <string name="bitki_care_note_done">Note</string>
+    <!-- Toast after one tap: "Pothos watered" -->
+    <string name="bitki_care_logged">%1$s: %2$s</string>
+
+    <!-- Light -->
+    <string name="bitki_light_low">Low light</string>
+    <string name="bitki_light_medium">Medium light</string>
+    <string name="bitki_light_bright">Bright, indirect</string>
+    <string name="bitki_light_direct">Direct sun</string>
+
+    <!-- Schedule words -->
+    <string name="bitki_due_today">Today</string>
+    <string name="bitki_due_tomorrow">Tomorrow</string>
+    <string name="bitki_never">Never</string>
+    <string name="bitki_today_word">today</string>
+    <string name="bitki_yesterday_word">yesterday</string>
+    <string name="bitki_no_schedule">No schedule</string>
+    <string name="bitki_water_today">Water today</string>
+    <string name="bitki_feed_today">Fertilize today</string>
+    <plurals name="bitki_in_days">
+        <item quantity="one">in %d day</item>
+        <item quantity="other">in %d days</item>
+    </plurals>
+    <plurals name="bitki_days_late">
+        <item quantity="one">%d day late</item>
+        <item quantity="other">%d days late</item>
+    </plurals>
+    <plurals name="bitki_days_ago">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <plurals name="bitki_every_days">
+        <item quantity="one">Every day</item>
+        <item quantity="other">Every %d days</item>
+    </plurals>
+    <plurals name="bitki_days_unit">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="bitki_plant_count">
+        <item quantity="one">%d plant</item>
+        <item quantity="other">%d plants</item>
+    </plurals>
+    <string name="bitki_days_suffix">days</string>
+    <string name="bitki_season_winter">Winter: watering every %1$d days instead of %2$d</string>
+    <string name="bitki_season_summer">Summer: watering every %1$d days instead of %2$d</string>
+
+    <!-- Notifications -->
+    <string name="bitki_channel">Care reminders</string>
+    <string name="bitki_channel_desc">Once a day: plants to water or fertilize today</string>
+    <plurals name="bitki_notif_title">
+        <item quantity="one">%d plant needs you today</item>
+        <item quantity="other">%d plants need you today</item>
+    </plurals>
+    <string name="bitki_notif_water">water</string>
+    <string name="bitki_notif_feed">fertilize</string>
+    <string name="bitki_notif_all_done">Mark all done</string>
+    <string name="bitki_notif_test">Reminders are working. Add a plant to get its care reminders.</string>
+
+    <!-- Ready-made plants -->
+    <string name="bitki_p_pothos">Pothos</string>
+    <string name="bitki_p_monstera">Monstera</string>
+    <string name="bitki_p_succulent">Succulent</string>
+    <string name="bitki_p_cactus">Cactus</string>
+    <string name="bitki_p_orchid">Orchid</string>
+    <string name="bitki_p_snake">Snake plant</string>
+    <string name="bitki_p_zz">ZZ plant</string>
+    <string name="bitki_p_peace_lily">Peace lily</string>
+    <string name="bitki_p_rubber">Rubber plant</string>
+    <string name="bitki_p_ficus">Weeping fig</string>
+    <string name="bitki_p_aloe">Aloe vera</string>
+    <string name="bitki_p_spider">Spider plant</string>
+    <string name="bitki_p_violet">African violet</string>
+    <string name="bitki_p_geranium">Geranium</string>
+    <string name="bitki_p_dieffenbachia">Dumb cane</string>
+    <string name="bitki_p_yucca">Yucca</string>
+    <string name="bitki_p_basil">Basil</string>
+    <string name="bitki_p_rosemary">Rosemary</string>
+    <string name="bitki_p_lavender">Lavender</string>
+    <string name="bitki_p_fern">Boston fern</string>
+
+    <string name="bitki_tip_pothos">Water when the top 2–3 cm of soil is dry. Yellow leaves usually mean too much water.</string>
+    <string name="bitki_tip_monstera">Likes bright, indirect light. Let the top of the soil dry between waterings and wipe the leaves now and then.</string>
+    <string name="bitki_tip_succulent">Water deeply, then let the soil dry out completely. Water much less in winter.</string>
+    <string name="bitki_tip_cactus">Needs lots of sun and very little water. In winter, water about once a month.</string>
+    <string name="bitki_tip_orchid">Soak the roots for 10–15 minutes, then drain well. Silvery roots mean it is time to water.</string>
+    <string name="bitki_tip_snake">Very easy: tolerates low light and dry soil. Overwatering is the main risk.</string>
+    <string name="bitki_tip_zz">Stores water in its roots. Water only when the soil is fully dry.</string>
+    <string name="bitki_tip_peace_lily">Droops when thirsty and recovers soon after watering. Keep away from direct sun.</string>
+    <string name="bitki_tip_rubber">Keep in bright light, water when the top of the soil is dry, and wipe dust off the leaves.</string>
+    <string name="bitki_tip_ficus">Dislikes being moved and drafts. Keep it in one bright spot and water evenly.</string>
+    <string name="bitki_tip_aloe">Loves sun. Let the soil dry fully between waterings.</string>
+    <string name="bitki_tip_spider">Keep the soil lightly moist. Brown tips can come from hard tap water.</string>
+    <string name="bitki_tip_violet">Water from below and keep water off the leaves. Likes bright light without direct sun.</string>
+    <string name="bitki_tip_geranium">Needs plenty of sun. Remove faded flowers to get new ones.</string>
+    <string name="bitki_tip_dieffenbachia">Keep the soil lightly moist. The sap irritates skin; keep it away from pets and children.</string>
+    <string name="bitki_tip_yucca">Tough and drought tolerant. Water when the soil is dry a few centimetres down.</string>
+    <string name="bitki_tip_basil">Keep the soil moist and the plant in sun. Pinch off the tips so it grows bushy.</string>
+    <string name="bitki_tip_rosemary">Likes sun and well-drained soil. Let it dry a little between waterings.</string>
+    <string name="bitki_tip_lavender">Needs full sun and dry roots. Too much water is worse than too little.</string>
+    <string name="bitki_tip_fern">Likes humidity: keep the soil moist and mist the leaves often.</string>
+</resources>

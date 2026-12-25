@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ana ekran (MainActivity). -->
+<resources>
+    <!-- Sekmeler -->
+    <string name="bitki_main_tab_today">Bugün</string>
+    <string name="bitki_main_tab_plants">Bitkiler</string>
+
+    <!-- Başlık alt satırı: "5 bitki · bugün 2 bakım" -->
+    <plurals name="bitki_main_subtitle_due">
+        <item quantity="one">bugün %d bakım</item>
+        <item quantity="other">bugün %d bakım</item>
+    </plurals>
+    <string name="bitki_main_subtitle_clear">bugün her şey tamam</string>
+
+    <!-- Bugün özet kartı -->
+    <plurals name="bitki_main_left">
+        <item quantity="one">%d bakım kaldı</item>
+        <item quantity="other">%d bakım kaldı</item>
+    </plurals>
+    <string name="bitki_main_all_done">Bugün her şey tamam 🌿</string>
+    <plurals name="bitki_main_done_today">
+        <item quantity="one">Bugün %d bakım yapıldı</item>
+        <item quantity="other">Bugün %d bakım yapıldı</item>
+    </plurals>
+    <plurals name="bitki_main_late_count">
+        <item quantity="one">%d gecikmiş</item>
+        <item quantity="other">%d gecikmiş</item>
+    </plurals>
+    <plurals name="bitki_main_plants_waiting">
+        <item quantity="one">%d bitki seni bekliyor</item>
+        <item quantity="other">%d bitki seni bekliyor</item>
+    </plurals>
+    <string name="bitki_main_next">Sıradaki: %1$s · %2$s</string>
+    <string name="bitki_main_no_schedule_any">Henüz bakım planı yok</string>
+    <string name="bitki_main_ring_desc">Bugün %2$d bakımdan %1$d tanesi yapıldı</string>
+
+    <!-- Bugün bölümleri -->
+    <string name="bitki_main_sec_late">Gecikenler</string>
+    <string name="bitki_main_sec_today">Bugün</string>
+    <string name="bitki_main_sec_soon">Yakında</string>
+    <plurals name="bitki_main_nothing_soon">
+        <item quantity="one">Yarın bakım yok</item>
+        <item quantity="other">Önümüzdeki %d günde bakım yok</item>
+    </plurals>
+
+    <!-- Görev düğmeleri -->
+    <string name="bitki_main_btn_watered">Suladım</string>
+    <string name="bitki_main_btn_fed">Gübreledim</string>
+    <string name="bitki_main_btn_desc">%1$s, %2$s</string>
+    <string name="bitki_main_early_desc">Şimdi kaydet: %1$s, %2$s</string>
+    <string name="bitki_main_water_all">Hepsini sula (%d)</string>
+    <plurals name="bitki_main_watered_many">
+        <item quantity="one">%d bitki sulandı</item>
+        <item quantity="other">%d bitki sulandı</item>
+    </plurals>
+
+    <!-- Boş durum -->
+    <string name="bitki_main_empty_title">Henüz bitki yok</string>
+    <string name="bitki_main_empty_text">İlk bitkini ekle; sulama ve gübre zamanı gelince sana hatırlatalım.</string>
+    <string name="bitki_main_empty_add">Bitki ekle</string>
+    <string name="bitki_main_presets">Hazır bitkiler</string>
+
+    <!-- Bitkiler sekmesi -->
+    <string name="bitki_main_search_hint">Bitki ara</string>
+    <string name="bitki_main_search_clear">Aramayı temizle</string>
+    <string name="bitki_main_room_all">Tümü</string>
+    <string name="bitki_main_all_plants">Tüm bitkiler</string>
+    <string name="bitki_main_sort">Sırala</string>
+    <string name="bitki_main_sort_next">Sıradaki bakım</string>
+    <string name="bitki_main_sort_name">Ada göre</string>
+    <string name="bitki_main_sort_room">Odaya göre</string>
+    <string name="bitki_main_sort_desc">Sıralama: %s</string>
+    <string name="bitki_main_no_match">Eşleşen bitki yok</string>
+    <string name="bitki_main_no_match_hint">Başka bir ad ya da oda dene.</string>
+    <string name="bitki_main_watered_today">Bugün sulandı</string>
+    <string name="bitki_main_card_desc">%1$s. %2$s. Sulama: %3$s</string>
+    <string name="bitki_main_delete_title">%s silinsin mi?</string>
+    <string name="bitki_main_delete_text">Bakım geçmişi ve fotoğrafı da silinir.</string>
+</resources>

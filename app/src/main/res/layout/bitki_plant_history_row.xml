@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One care history row (PlantActivity). Tile tint, texts and the long press are set from code. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bitki_plant_history_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="false"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:longClickable="true"
+    android:minHeight="58dp"
+    android:orientation="horizontal"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <FrameLayout
+        android:id="@+id/bitki_plant_history_tile"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:importantForAccessibility="no">
+
+        <ImageView
+            android:id="@+id/bitki_plant_history_icon"
+            android:layout_width="19dp"
+            android:layout_height="19dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/bitki_plant_history_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/inter_semibold"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textColor="?attr/bitki_textPrimary"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/bitki_plant_history_note"
+            style="@style/Bitki.Text.Muted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:importantForAccessibility="no"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="6"
+            android:textSize="13.5sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/bitki_plant_history_time"
+        style="@style/Bitki.Text.Muted"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:fontFeatureSettings="tnum"
+        android:importantForAccessibility="no"
+        android:maxLines="1" />
+
+    <ImageView
+        android:id="@+id/bitki_plant_history_more"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="2dp"
+        android:clickable="true"
+        android:contentDescription="@string/bitki_plant_entry_options"
+        android:focusable="true"
+        android:padding="9dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bitki_ic_more"
+        app:tint="?attr/bitki_textMuted" />
+</LinearLayout>

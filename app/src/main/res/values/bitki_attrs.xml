@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gun theme attributes. Set by Theme.Bitki and changed by the ThemeOverlay.Bitki.* overlays. -->
+<resources>
+    <attr name="bitki_glassFill" format="color|reference" />
+    <attr name="bitki_glassStroke" format="color|reference" />
+    <attr name="bitki_glassSheen" format="color|reference" />
+    <attr name="bitki_glassPressed" format="color|reference" />
+    <attr name="bitki_trackFill" format="color|reference" />
+    <attr name="bitki_thumbFill" format="color|reference" />
+    <attr name="bitki_textPrimary" format="color|reference" />
+    <attr name="bitki_textMuted" format="color|reference" />
+    <attr name="bitki_accent" format="color|reference" />
+    <attr name="bitki_accent2" format="color|reference" />
+    <attr name="bitki_blob1" format="color|reference" />
+    <attr name="bitki_blob2" format="color|reference" />
+    <attr name="bitki_blob3" format="color|reference" />
+    <attr name="bitki_blob4" format="color|reference" />
+    <attr name="bitki_showBlobs" format="boolean" />
+</resources>

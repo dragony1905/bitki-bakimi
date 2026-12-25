@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plant detail screen (PlantActivity). Turkish: values-tr/bitki_plant_strings.xml -->
+<resources>
+    <string name="bitki_plant_photo_desc">Photo of %1$s</string>
+    <string name="bitki_plant_light_desc">Light: %1$s</string>
+    <string name="bitki_plant_light_chip" translatable="false">%1$s  %2$s</string>
+
+    <!-- Care cards -->
+    <string name="bitki_plant_water_title">Watering</string>
+    <string name="bitki_plant_feed_title">Fertilizer</string>
+    <string name="bitki_plant_action_water">Watered</string>
+    <string name="bitki_plant_action_feed">Fertilized</string>
+    <string name="bitki_plant_last">Last: %1$s</string>
+    <string name="bitki_plant_last_never">Not done yet</string>
+    <string name="bitki_plant_set_in_edit">Set a schedule in Edit</string>
+    <string name="bitki_plant_done_today">Done today</string>
+
+    <!-- Other care -->
+    <string name="bitki_plant_more_care">Log other care</string>
+
+    <!-- Care tip -->
+    <string name="bitki_plant_tip_title">Care tip</string>
+    <string name="bitki_plant_suggested">Suggested: %1$s</string>
+    <plurals name="bitki_plant_sugg_water">
+        <item quantity="one">water every day</item>
+        <item quantity="other">water every %d days</item>
+    </plurals>
+    <plurals name="bitki_plant_sugg_feed">
+        <item quantity="one">fertilize every day</item>
+        <item quantity="other">fertilize every %d days</item>
+    </plurals>
+
+    <!-- History -->
+    <string name="bitki_plant_today">Today</string>
+    <string name="bitki_plant_yesterday">Yesterday</string>
+    <string name="bitki_plant_history_empty">No care logged yet</string>
+    <string name="bitki_plant_show_all">Show all</string>
+    <string name="bitki_plant_show_less">Show less</string>
+    <plurals name="bitki_plant_entries">
+        <item quantity="one">%d entry</item>
+        <item quantity="other">%d entries</item>
+    </plurals>
+    <string name="bitki_plant_entry_options">Entry options</string>
+    <string name="bitki_plant_entry_delete_title">Delete this entry?</string>
+    <string name="bitki_plant_entry_delete_msg">%1$s · %2$s, %3$s</string>
+    <string name="bitki_plant_entry_deleted">Entry deleted</string>
+
+    <!-- Note sheet -->
+    <string name="bitki_plant_note_title">Add a note</string>
+    <string name="bitki_plant_note_hint">A new leaf, pests, moved to the balcony…</string>
+    <string name="bitki_plant_note_saved">Note saved</string>
+</resources>

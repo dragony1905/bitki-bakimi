@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity). bitki_set_lang_tr / bitki_set_lang_en çevrilmez, yalnızca values/ içinde. -->
+<resources>
+    <string name="bitki_set_title">Ayarlar</string>
+
+    <string name="bitki_set_section_appearance">Görünüm</string>
+    <string name="bitki_set_theme_system">Sistem</string>
+    <string name="bitki_set_theme_light">Açık</string>
+    <string name="bitki_set_theme_dark">Koyu</string>
+    <string name="bitki_set_theme_black">Düz siyah</string>
+    <string name="bitki_set_theme_white">Düz beyaz</string>
+    <string name="bitki_set_accent">Renk</string>
+    <string name="bitki_set_accent_leaf">Yaprak</string>
+    <string name="bitki_set_accent_ocean">Okyanus</string>
+    <string name="bitki_set_accent_teal">Turkuaz</string>
+    <string name="bitki_set_accent_lavender">Lavanta</string>
+    <string name="bitki_set_accent_rose">Gül</string>
+    <string name="bitki_set_accent_sunset">Gün batımı</string>
+
+    <string name="bitki_set_section_language">Dil</string>
+    <string name="bitki_set_lang_system">Sistem</string>
+
+    <string name="bitki_set_section_reminders">Hatırlatma</string>
+    <string name="bitki_set_remind">Günlük hatırlatma</string>
+    <string name="bitki_set_remind_sub">Sulanacak bitkiler için her gün bir bildirim</string>
+    <string name="bitki_set_remind_time">Hatırlatma saati</string>
+    <string name="bitki_set_remind_time_sub">Yalnızca bakım isteyen bir bitki olduğu günler gelir</string>
+    <string name="bitki_set_notif_off">Bildirimler kapalı — aç</string>
+    <string name="bitki_set_notif_off_sub">Bildirimlere izin verene kadar hatırlatmalar gelmez</string>
+    <string name="bitki_set_test">Deneme bildirimi gönder</string>
+    <string name="bitki_set_test_sub">Günlük hatırlatmanın nasıl göründüğüne bak</string>
+    <string name="bitki_set_test_sent">Deneme bildirimi gönderildi</string>
+    <string name="bitki_set_test_failed">Bu uygulamanın bildirimleri kapalı</string>
+    <string name="bitki_set_turn_on">Aç</string>
+    <string name="bitki_set_remind_on_blocked">Hatırlatma açık ama bildirimler kapalı</string>
+
+    <string name="bitki_set_time_title">Hatırlatma saati</string>
+    <string name="bitki_set_time_message">Hazır bir saat seç ya da kendin yaz</string>
+    <string name="bitki_set_time_hour">Saat</string>
+    <string name="bitki_set_time_minute">Dakika</string>
+    <string name="bitki_set_time_hour_hint">SS</string>
+    <string name="bitki_set_time_minute_hint">DD</string>
+    <string name="bitki_set_time_invalid">00:00 ile 23:59 arasında bir saat yaz</string>
+    <string name="bitki_set_time_saved">Hatırlatma saati %1$s olarak ayarlandı</string>
+
+    <string name="bitki_set_section_watering">Sulama</string>
+    <string name="bitki_set_seasonal">Mevsime göre ayarla</string>
+    <string name="bitki_set_seasonal_sub">Kışın (Ara–Şub) daha seyrek, yazın (Haz–Ağu) daha sık sular</string>
+    <string name="bitki_set_soon">Yakında listesi</string>
+    <string name="bitki_set_soon_sub">Bugün ekranı kaç gün ilerisini göstersin</string>
+
+    <string name="bitki_set_section_data">Veriler</string>
+    <string name="bitki_set_backup">Yedekle</string>
+    <string name="bitki_set_backup_sub">Tüm bitkilerini, bakım geçmişini ve fotoğraflarını bir dosyaya kaydet</string>
+    <string name="bitki_set_backup_done">Yedek kaydedildi</string>
+    <string name="bitki_set_backup_failed">Yedek kaydedilemedi</string>
+    <string name="bitki_set_restore">Yedekten geri yükle</string>
+    <string name="bitki_set_restore_sub">Yedek dosyasındaki bitkileri ekler; zaten olanlar güncellenir</string>
+    <plurals name="bitki_set_restore_done">
+        <item quantity="one">%d bitki geri yüklendi</item>
+        <item quantity="other">%d bitki geri yüklendi</item>
+    </plurals>
+    <string name="bitki_set_restore_invalid">Bu bir yedek dosyası değil</string>
+    <string name="bitki_set_restore_failed">Dosya okunamadı</string>
+    <string name="bitki_set_reset">Tüm bitkileri sil</string>
+    <string name="bitki_set_reset_title">Tüm bitkiler silinsin mi?</string>
+    <string name="bitki_set_reset_message">Tüm bitkiler, bakım geçmişleri ve fotoğrafları silinecek. Bu işlem geri alınamaz.</string>
+    <string name="bitki_set_cancel">Vazgeç</string>
+    <string name="bitki_set_delete">Sil</string>
+    <string name="bitki_set_reset_done">Tüm bitkiler silindi</string>
+    <plurals name="bitki_set_storage_photos">
+        <item quantity="one">%d fotoğraf</item>
+        <item quantity="other">%d fotoğraf</item>
+    </plurals>
+
+    <string name="bitki_set_section_about">Hakkında</string>
+    <string name="bitki_set_version">Sürüm</string>
+    <string name="bitki_set_source">Kaynak kod</string>
+    <string name="bitki_set_source_sub">GitHub\'da ücretsiz ve açık kaynak</string>
+    <string name="bitki_set_data_local">Veriler yalnızca bu telefonda saklanır; uygulamanın internet izni yok.</string>
+    <string name="bitki_set_open_failed">Bu ekran açılamadı</string>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bitki_edit_new">Yeni bitki</string>
+    <string name="bitki_edit_heading_edit">Bitkiyi düzenle</string>
+    <string name="bitki_edit_photo_cd">Bitkinin fotoğrafı ya da emojisi. Fotoğrafı değiştirmek için dokun</string>
+    <string name="bitki_edit_photo_hint">Fotoğraf eklemek için dokun ya da bir emoji seç</string>
+    <string name="bitki_edit_photo_choose">Fotoğraf seç</string>
+    <string name="bitki_edit_photo_remove">Fotoğrafı kaldır</string>
+    <string name="bitki_edit_photo_preparing">Hazırlanıyor…</string>
+    <string name="bitki_edit_photo_failed">Bu fotoğraf okunamadı</string>
+    <string name="bitki_edit_emoji_cd">Emoji %1$s</string>
+
+    <string name="bitki_edit_section_preset">Hazır bitki</string>
+    <string name="bitki_edit_preset_row">Hazır bitki</string>
+    <string name="bitki_edit_preset_pick">Seç (isteğe bağlı)</string>
+    <string name="bitki_edit_preset_hint">Bitkiye uygun bakımı kendisi doldurur</string>
+    <string name="bitki_edit_preset_applied">Önerilen bakım ayarlandı</string>
+
+    <string name="bitki_edit_section_info">Bilgiler</string>
+    <string name="bitki_edit_name_label">Ad</string>
+    <string name="bitki_edit_name_hint">ör. Salondaki sarmaşık</string>
+    <string name="bitki_edit_species_label">Tür</string>
+    <string name="bitki_edit_species_hint">İsteğe bağlı</string>
+    <string name="bitki_edit_room_label">Oda</string>
+    <string name="bitki_edit_room_hint">İsteğe bağlı</string>
+    <string name="bitki_edit_err_name">Bitkiye bir ad ver</string>
+    <string name="bitki_edit_room_1">Salon</string>
+    <string name="bitki_edit_room_2">Mutfak</string>
+    <string name="bitki_edit_room_3">Yatak odası</string>
+    <string name="bitki_edit_room_4">Balkon</string>
+    <string name="bitki_edit_room_5">Banyo</string>
+    <string name="bitki_edit_room_6">Çalışma odası</string>
+
+    <string name="bitki_edit_section_care">Bakım</string>
+    <string name="bitki_edit_water">Sulama</string>
+    <string name="bitki_edit_feed">Gübreleme</string>
+    <string name="bitki_edit_water_switch_cd">Sulama planı</string>
+    <string name="bitki_edit_feed_switch_cd">Gübreleme planı</string>
+    <string name="bitki_edit_water_title">Kaç günde bir sulansın?</string>
+    <string name="bitki_edit_feed_title">Kaç günde bir gübrelensin?</string>
+    <string name="bitki_edit_last_water">Son sulama</string>
+    <string name="bitki_edit_last_feed">Son gübreleme</string>
+    <string name="bitki_edit_ago_today">Bugün</string>
+    <string name="bitki_edit_ago_yesterday">Dün</string>
+    <string name="bitki_edit_ago_week">1 hafta önce</string>
+    <string name="bitki_edit_ago_other">Diğer…</string>
+    <string name="bitki_edit_ago_title">Kaç gün önce?</string>
+    <string name="bitki_edit_light">Işık</string>
+    <string name="bitki_edit_light_low">Az</string>
+    <string name="bitki_edit_light_medium">Orta</string>
+    <string name="bitki_edit_light_bright">Bol</string>
+    <string name="bitki_edit_light_direct">Güneş</string>
+    <string name="bitki_edit_remind">Hatırlat</string>
+    <string name="bitki_edit_remind_sub">Günlük bildirimde göster</string>
+
+    <string name="bitki_edit_section_notes">Notlar</string>
+    <string name="bitki_edit_note_hint">Nereden geldi, neyi sever…</string>
+
+    <string name="bitki_edit_delete">Bitkiyi sil</string>
+    <string name="bitki_edit_delete_title">Bu bitki silinsin mi?</string>
+    <string name="bitki_edit_delete_message">%1$s ve bakım geçmişi silinecek.</string>
+    <string name="bitki_edit_discard_title">Değişiklikler atılsın mı?</string>
+    <string name="bitki_edit_discard_message">Burada değiştirdiklerin kaydedilmeyecek.</string>
+    <string name="bitki_edit_discard_confirm">At</string>
+
+    <string name="bitki_preset_title">Bitki seç</string>
+    <string name="bitki_preset_search_hint">Bitki ara</string>
+    <string name="bitki_preset_clear">Aramayı temizle</string>
+    <string name="bitki_preset_none">Hazır bitki yok</string>
+    <string name="bitki_preset_none_sub">Bakımı kendim ayarlayacağım</string>
+    <string name="bitki_preset_empty">Eşleşen bitki yok</string>
+    <string name="bitki_preset_care">💧 %1$s · %2$s %3$s</string>
+</resources>

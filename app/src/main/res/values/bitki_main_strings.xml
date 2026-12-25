@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screen (MainActivity). Turkish: values-tr/bitki_main_strings.xml -->
+<resources>
+    <!-- Tabs -->
+    <string name="bitki_main_tab_today">Today</string>
+    <string name="bitki_main_tab_plants">Plants</string>
+
+    <!-- Header subtitle: "5 plants · 2 to do today" -->
+    <plurals name="bitki_main_subtitle_due">
+        <item quantity="one">%d to do today</item>
+        <item quantity="other">%d to do today</item>
+    </plurals>
+    <string name="bitki_main_subtitle_clear">all done today</string>
+
+    <!-- Today summary card -->
+    <plurals name="bitki_main_left">
+        <item quantity="one">%d task left</item>
+        <item quantity="other">%d tasks left</item>
+    </plurals>
+    <string name="bitki_main_all_done">All done for today 🌿</string>
+    <plurals name="bitki_main_done_today">
+        <item quantity="one">%d done today</item>
+        <item quantity="other">%d done today</item>
+    </plurals>
+    <plurals name="bitki_main_late_count">
+        <item quantity="one">%d late</item>
+        <item quantity="other">%d late</item>
+    </plurals>
+    <plurals name="bitki_main_plants_waiting">
+        <item quantity="one">%d plant is waiting for you</item>
+        <item quantity="other">%d plants are waiting for you</item>
+    </plurals>
+    <string name="bitki_main_next">Next: %1$s · %2$s</string>
+    <string name="bitki_main_no_schedule_any">No care scheduled yet</string>
+    <string name="bitki_main_ring_desc">%1$d of %2$d cares done today</string>
+
+    <!-- Today sections -->
+    <string name="bitki_main_sec_late">Late</string>
+    <string name="bitki_main_sec_today">Today</string>
+    <string name="bitki_main_sec_soon">Coming up</string>
+    <plurals name="bitki_main_nothing_soon">
+        <item quantity="one">Nothing due tomorrow</item>
+        <item quantity="other">Nothing due in the next %d days</item>
+    </plurals>
+
+    <!-- Task buttons -->
+    <string name="bitki_main_btn_watered">Watered</string>
+    <string name="bitki_main_btn_fed">Fertilized</string>
+    <!-- TalkBack: "Watered, Pothos" -->
+    <string name="bitki_main_btn_desc">%1$s, %2$s</string>
+    <!-- TalkBack for the early tick: "Log now: Pothos, Watered" -->
+    <string name="bitki_main_early_desc">Log now: %1$s, %2$s</string>
+    <string name="bitki_main_water_all">Water all (%d)</string>
+    <plurals name="bitki_main_watered_many">
+        <item quantity="one">%d plant watered</item>
+        <item quantity="other">%d plants watered</item>
+    </plurals>
+
+    <!-- Empty state -->
+    <string name="bitki_main_empty_title">No plants yet</string>
+    <string name="bitki_main_empty_text">Add your first plant and you will get a reminder when it needs water or fertilizer.</string>
+    <string name="bitki_main_empty_add">Add plant</string>
+    <string name="bitki_main_presets">Popular plants</string>
+
+    <!-- Plants tab -->
+    <string name="bitki_main_search_hint">Search plants</string>
+    <string name="bitki_main_search_clear">Clear search</string>
+    <string name="bitki_main_room_all">All</string>
+    <string name="bitki_main_all_plants">All plants</string>
+    <string name="bitki_main_sort">Sort</string>
+    <string name="bitki_main_sort_next">Next care</string>
+    <string name="bitki_main_sort_name">Name</string>
+    <string name="bitki_main_sort_room">Room</string>
+    <string name="bitki_main_sort_desc">Sort: %s</string>
+    <string name="bitki_main_no_match">No matching plants</string>
+    <string name="bitki_main_no_match_hint">Try another name or room.</string>
+    <string name="bitki_main_watered_today">Watered today</string>
+    <!-- TalkBack for a plant card: "Pothos. Living room · Pothos. Water: Tomorrow" -->
+    <string name="bitki_main_card_desc">%1$s. %2$s. Water: %3$s</string>
+    <string name="bitki_main_delete_title">Delete %s?</string>
+    <string name="bitki_main_delete_text">Its care history and photo will be deleted too.</string>
+</resources>

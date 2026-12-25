@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A section header on the main screen ("Late", "Today", "Coming up", or a room name). -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bitki_main_section_title"
+    style="@style/Bitki.Text.Section"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="6dp"
+    android:layout_marginTop="24dp"
+    android:layout_marginEnd="6dp"
+    android:accessibilityHeading="true"
+    android:ellipsize="end"
+    android:maxLines="1" />
