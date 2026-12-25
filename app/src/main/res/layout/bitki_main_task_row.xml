@@ -82,7 +82,7 @@
                 android:layout_weight="1"
                 android:ellipsize="end"
                 android:fontFamily="@font/inter_medium"
-                android:maxLines="1"
+                android:maxLines="2"
                 android:textSize="13sp" />
         </LinearLayout>
     </LinearLayout>

@@ -520,7 +520,8 @@ class MainActivity : BitkiBaseActivity() {
             early.visibility = View.VISIBLE
             early.background = BitkiGlass.circle(this)
             early.setImageResource(R.drawable.bitki_ic_tick)
-            early.imageTintList = ColorStateList.valueOf(accent)
+            // Theme text color: reads on glass in every mode (accent green was dim on dark glass)
+            early.imageTintList = ColorStateList.valueOf(bitkiColor(R.attr.bitki_textPrimary, Color.BLACK))
             early.contentDescription = getString(R.string.bitki_main_early_desc, p.name, label)
             BitkiDialogs.asButton(early)
             early.bitkiPressSpring(0.88f)

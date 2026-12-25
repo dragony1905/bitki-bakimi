@@ -71,6 +71,8 @@ for mode in no yes; do
   find_id bitki_edit_note && type_in bitki_edit_note "Haftada bir kontrol"
   hide_kb; shot edit-bottom-$mode 1
   tap_id bitki_edit_save; shot main-1-$mode 3; crashed "save 1"
+  # Android 13+ asks for notifications once the first plant exists
+  if exists_text "Allow"; then tap_text "Allow"; sleep 2; fi
   # 2) plant by typing only, never watered
   tap_id bitki_main_add; sleep 3
   type_in bitki_edit_name "Kaktus"
@@ -108,7 +110,6 @@ for mode in no yes; do
   swipe_down; swipe_down; swipe_down
   tap_id bitki_plant_edit; shot plant-edit-$mode 3
   adb shell input keyevent 4; sleep 2; adb shell input keyevent 4; sleep 2
-  adb shell input keyevent 4; sleep 2
   shot plants-after-$mode 2; crashed "plants"
   # settings
   tap_id bitki_main_settings; shot settings-$mode 4
